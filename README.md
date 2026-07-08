@@ -1,5 +1,5 @@
 # ICPC-Assiut-Sheets
-Solutions to ICPC Assiut University Training Sheets with C programming language.
+Solutions to ICPC Assiut University Training Sheets with C++ programming language.
 
 #  About the Problems
 Feel free to explore different solutions and experiment with different approaches to problem-solving. Remember, there is no one "right" way to solve a problem, so don't be afraid to try new things and make mistakes along the way.
